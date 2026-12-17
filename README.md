@@ -54,15 +54,13 @@ Those are external projects that are needed and used by Pytition, but included i
 
 ## Dependencies
 
-* Python 3.8 up to 3.11
-* Django 4.2.x
-* django-tinymce 3.5.0
-* django-colorfield 0.8.0
-* requests 2.20.x
-* mysqlclient 2.0.1
-* beautifulsoup4 4.6.3
-* django-formtools 2.2
-* bcrypt
+* Python 3.11 or newer (see the project's Python requirement).
+* Django 5.2.x.
+
+The complete runtime dependency requirements are maintained in
+[pyproject.toml](pyproject.toml), and resolved versions are recorded in
+[pdm.lock](pdm.lock). Use the documented PDM installation workflow rather
+than manually installing an outdated list of dependencies.
 
 ## Translations
 

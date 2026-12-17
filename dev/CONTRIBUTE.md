@@ -27,15 +27,13 @@ See https://pytition.readthedocs.io/en/latest/installation.html#installation-via
 
 ### With a script (not recommended)
 
-You can use [this script](https://github.com/pytition/Pytition/blob/master/dev/dev_setup.sh) to setup a development environment.
-If you trust it, run, in the directory where you want to clone the project:
+The setup script below installs the development dependencies with PDM and prepares the SQLite database and development superuser. Review it before running it, because it creates a superuser and may install operating-system packages on Debian-based systems:
 
 ```bash
-curl -sSL "https://raw.githubusercontent.com/pytition/Pytition/master/dev/dev_setup.sh" | sh
+./dev/dev_setup.sh
 ```
 
-This script is only proven to work on a fresh Ubuntu 18.04 install.
-You can use VirtualBox, Docker, qemu or whatever virtualisation/containerization technology you prefer.
+If you do not want to run the script, install the dependencies with `pdm install --dev` and perform the remaining initialization steps manually.
 
 
 ## Run tests
